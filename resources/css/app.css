@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        background:
+            radial-gradient(circle at 12% 8%, rgba(244, 114, 182, 0.10), transparent 28rem),
+            radial-gradient(circle at 88% 18%, rgba(129, 140, 248, 0.10), transparent 26rem),
+            linear-gradient(180deg, #fffaff 0%, #f8fafc 42%, #fff 100%);
+        background-attachment: fixed;
+    }
+
+    ::selection {
+        @apply bg-fuchsia-200 text-fuchsia-950;
+    }
+}
+
+@layer components {
+    .soft-card {
+        @apply border border-white/80 bg-white/85 shadow-[0_18px_50px_-24px_rgba(76,29,149,.22)] backdrop-blur-xl;
+    }
+
+    .page-heading {
+        @apply text-3xl font-extrabold tracking-tight text-slate-950 sm:text-4xl;
+    }
+
+    .eyebrow {
+        @apply text-xs font-bold uppercase tracking-[0.2em] text-fuchsia-600;
+    }
+
+    .primary-glow {
+        @apply rounded-xl bg-gradient-to-r from-fuchsia-600 to-violet-600 text-white shadow-[0_12px_30px_-12px_rgba(192,38,211,.75)] transition hover:-translate-y-0.5 hover:from-fuchsia-500 hover:to-violet-500;
+    }
+}
+
+@layer utilities {
+    html.dark {
+        color-scheme: dark;
+    }
+
+    html.dark body {
+        @apply bg-slate-950 text-slate-100;
+        background-color: #020617;
+        background-image: none;
+    }
+
+    html.dark .bg-white {
+        @apply bg-slate-900;
+    }
+
+    html.dark .bg-gray-100 {
+        @apply bg-slate-950;
+    }
+
+    html.dark .bg-slate-50,
+    html.dark .bg-slate-100,
+    html.dark .bg-fuchsia-100,
+    html.dark .bg-fuchsia-50,
+    html.dark .bg-indigo-50,
+    html.dark .bg-emerald-50,
+    html.dark .bg-rose-50 {
+        @apply bg-slate-800;
+    }
+
+    html.dark .text-slate-900,
+    html.dark .text-gray-900 {
+        @apply text-slate-100;
+    }
+
+    html.dark .text-slate-800,
+    html.dark .text-slate-700,
+    html.dark .text-gray-800,
+    html.dark .text-gray-700 {
+        @apply text-slate-200;
+    }
+
+    html.dark .text-slate-600,
+    html.dark .text-slate-500,
+    html.dark .text-gray-600,
+    html.dark .text-gray-500 {
+        @apply text-slate-400;
+    }
+
+    html.dark .text-fuchsia-700,
+    html.dark .text-indigo-600 {
+        @apply text-fuchsia-300;
+    }
+
+    html.dark .border-slate-100,
+    html.dark .border-slate-200,
+    html.dark .border-gray-100,
+    html.dark .border-gray-200,
+    html.dark .border-gray-300 {
+        @apply border-slate-700;
+    }
+
+    html.dark input,
+    html.dark textarea,
+    html.dark select {
+        @apply border-slate-600 bg-slate-800 text-slate-100 placeholder:text-slate-400;
+    }
+}
