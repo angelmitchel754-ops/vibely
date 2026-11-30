@@ -30,7 +30,7 @@ Live demo: https://vibely-9f50.onrender.com
 - php artisan key:generate
 - php artisan migrate
 - php artisan storage:link
-- npm istall
+- npm install
 - npm run dev
 
 ## In a second terminal:
@@ -48,4 +48,6 @@ Then open 127.0.0.1:8000
 
 Made by
 Angel - built step by step in VS Code
-php artisan storage:link npm install npm run dev
+php artisan storage:link 
+- npm install
+- npm run dev
