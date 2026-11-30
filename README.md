@@ -48,6 +48,6 @@ Then open 127.0.0.1:8000
 
 Made by
 Angel - built step by step in VS Code
-php artisan storage:link 
+- php artisan storage:link 
 - npm install
 - npm run dev
